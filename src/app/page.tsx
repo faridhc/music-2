@@ -27,7 +27,7 @@ const scrollVariants = {
     y: 0,
     transition: {
       duration: 0.7,
-      ease: [0.16, 1, 0.3, 1], // easeOutExpo
+      ease: [0.16, 1, 0.3, 1] as const, // easeOutExpo
       staggerChildren: 0.08
     }
   }
